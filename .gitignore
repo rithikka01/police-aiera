@@ -1,0 +1,11 @@
+# virtual environment
+.venv*
+__pycache__/
+*.pyc
+
+# environment variables
+.env
+
+# system files
+.DS_Store
+Thumbs.db
